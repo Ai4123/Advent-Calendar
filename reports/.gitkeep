@@ -1,1 +1,33 @@
+Advent Calendar Pricing & Value Analysis
+Renee, Revolution, Clarins and Dior | Data collected 20 Dec 2026 | Executive summary
 
+Business question: A mid-size beauty brand wants to launch an advent calendar next year. Based on how four brands across the price ladder price, fill and discount theirs, what price point, product mix and discount strategy should it use?
+
+Approach: I compiled 12 listings (5 core calendars in each brand’s home market, plus the same calendars in Ireland, France and the US), cleaned them into an Excel data model, and built a 3-page Power BI dashboard covering value-for-money, contents mix and cross-market pricing. All prices are converted to INR at approximate exchange rates.
+
+Core comparison
+
+Calendar	Price per item (INR)	Claimed worth / price paid	Discount seen
+Revolution UK, 24 items	200	2.67x	25%
+Renee India, 12 items	420	1.22x (vs MRP)	18% (vs MRP)
+Clarins UK, 24 items	704	2.06x	20%
+Clarins UK, 12 items	836	2.21x	20%
+Dior UK, 24 items	3,221	1.03x	0%
+
+Key findings
+
+• Value claims shrink as the tier rises. Mass and premium calendars advertise roughly 2x or more worth per rupee paid; Dior’s worth is about 1x and relies on exclusivity rather than a bargain.
+• Discounting follows positioning. Revolution, Clarins and Renee were discounted 18-25%; Dior was not discounted, and its US site sold out online by 30 Nov.
+• Premium brands lean on minis. Only 4 of Clarins’ 24 items are full-size, against 10 of 24 for Revolution, which also adds 6 accessories. Revolution is 75% makeup and 25% tools, while Clarins is about half skincare.
+• Pricing differs by market. Dior’s price is within about 2% across the UK, France and the US; Clarins’ list price is roughly 12-18% lower in Ireland than in the UK.
+
+Recommendation (hypotheses to test)
+
+1.  Choose a lane. Without luxury equity, a value-led lane (about 2x claimed worth, priced between roughly INR 200 and INR 700 per item) is safer than a prestige lane that depends on scarcity.
+2.  Build the mix around a few full-size heroes. Use 3-4 full-size products and fill the rest with minis, as Clarins does, to support the worth claim without a large cost increase.
+3.  Price for the markdown. Expect a 20-25% discount in Nov-Dec and set the list price so the discounted price still meets margin.
+4.  Launch early. Dior launched on 1 Oct and discounts were already live by 10 Nov, so an early-autumn launch captures full-price demand.
+
+Data quality and limitations
+
+Data was gathered through AI-assisted web retrieval from brand pages, retailers and articles, and was not manually verified line by line. Prices and stock status are indicative snapshots, several from cached pages with unknown dates. Claimed worth is brand-, retailer- or third-party-stated (Dior’s is a third-party estimate; Renee’s is its MRP). Exchange rates are approximate. No sales data is public, so discounts and sell-outs are proxies for demand, and the sample is small. The project demonstrates the analytical approach rather than audited market figures.
